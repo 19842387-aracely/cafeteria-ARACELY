@@ -1,0 +1,1042 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>kitty & friends coffee</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+        rel="stylesheet">
+    <link rel="stylesheet" href="estilos.css">
+    <style>
+        /* =========================
+           OCULTAR PÁGINAS
+        ========================= */
+        .pagina {
+            display: none;
+            min-height: 80vh;
+        }
+        .pagina.activa {
+            display: block;
+        }
+        /* =========================
+           NAVEGACIÓN
+        ========================= */
+        .nav-link {
+            cursor: pointer;
+        }
+        /* =========================
+           BOTÓN
+        ========================= */
+        .btn-kitty {
+            background: #dd7ed5;
+            color: white;
+            border: none;
+        }
+        .btn-kitty:hover {
+            background: #d3b4d3;
+            color: white;
+        }
+        /* =========================
+           PRODUCTOS
+        ========================= */
+        .card-img-top {
+            height: 230px;
+            object-fit: cover;
+        }
+        .precio {
+            font-size: 20px;
+            font-weight: bold;
+        }
+        /* =========================
+           INICIO
+        ========================= */
+        .portada {
+            max-width: 400px;
+        }
+        /* =========================
+           FOOTER
+        ========================= */
+        footer {
+            margin-top: 30px;
+        }
+    </style>
+</head>
+<body>
+<!-- =====================================================
+     HEADER
+===================================================== -->
+<header class="navbar navbar-expand-lg sticky-top">
+
+    <div class="container">
+
+        <div class="logo d-flex align-items-center">
+
+            <img src="logo hello kitty.png"
+                class="rounded-circle me-3"
+                width="50px"
+                height="50px"
+                alt="Logo Hello Kitty">
+            <div>
+                <h1 class="h3 mb-0">
+                    Hello Kitty Café
+                </h1>
+                <p class="mb-0">
+                    ¡Cada taza tiene un toque de amor!
+                </p>
+            </div>
+        </div>
+        <button class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#menuNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <nav class="collapse navbar-collapse"
+            id="menuNav">
+
+            <div class="navbar-nav ms-auto">
+                <a class="nav-link"
+                    onclick="mostrarPagina('inicio')">
+                    Inicio
+                </a>
+                <a class="nav-link"
+                    onclick="mostrarPagina('quienes')">
+                    Quiénes Somos
+                </a>
+                <a class="nav-link"
+                    onclick="mostrarPagina('menu')">
+                    Menú
+                </a>
+                <a class="nav-link"
+                    onclick="mostrarPagina('contacto')">
+                    Contacto
+                </a>
+                <a class="nav-link"
+                    onclick="mostrarPagina('carrito')">
+                     Carrito
+                </a>
+
+            </div>
+
+        </nav>
+
+    </div>
+
+</header>
+
+
+<!-- =====================================================
+     INICIO
+===================================================== -->
+
+<section id="inicio"
+    class="pagina activa py-5">
+
+    <div class="container">
+
+        <div class="row align-items-center">
+
+            <div class="col-lg-6 text-center text-lg-start">
+
+                <h2 class="display-4 fw-bold">
+                    ¡kitty & friends coffee les da la bienvenida!
+                </h2>
+
+                <p class="lead">
+
+                    Disfruta de deliciosos cafés y postres
+                    inspirados en Hello Kitty y sus amigos .
+
+                </p>
+
+
+                <button
+                    onclick="mostrarPagina('menu')"
+                    class="btn btn-kitty btn-lg rounded-pill">
+
+                    Ver Menú
+
+                </button>
+
+            </div>
+
+
+            <div class="col-lg-6 text-center mt-4 mt-lg-0">
+
+                <img src="logo hello kitty.png"
+                    class="portada img-fluid"
+                    alt="Hello Kitty">
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     QUIÉNES SOMOS
+===================================================== -->
+
+<section id="quienes"
+    class="pagina py-5">
+
+    <div class="container">
+
+        <h2 class="text-center fw-bold mb-5">
+
+            Nosotros : 
+
+        </h2>
+
+
+        <div class="row align-items-center">
+
+
+            <div class="col-md-6 text-center">
+
+                <img src="./logo hello kitty.png"
+                    class="img-fluid portada"
+                    alt="Hello Kitty Café">
+
+            </div>
+
+
+            <div class="col-md-6">
+
+                <div class="card shadow border-0 p-4">
+
+                    <h3 class="fw-bold">
+
+                        kitty & friends coffee
+
+                    </h3>
+
+
+                    <p>
+
+                      Kitty & Friends Coffee
+
+Un pequeño rincón donde el café, los dulces y la ternura se encuentran. 
+
+En Kitty & Friends Coffee creamos un espacio inspirado en el encanto de Hello Kitty y sus amigos, pensado para disfrutar momentos especiales mientras descubres deliciosos coffees, postres, galletas y snacks preparados para alegrar tu día.
+
+Nuestra cafetería busca transmitir una sensación de **calidez, confianza y alegría, combinando sabores deliciosos con un ambiente adorable donde cada visita pueda convertirse en un recuerdo bonito.
+
+ Porque aquí no solo vienes por un café… vienes a disfrutar un momento hecho con cariño.
+
+ Kitty & Friends Coffee — pequeños momentos, grandes sonrisas.
+.  
+                       .
+
+                    </p>
+
+
+                    <p>
+
+                        Nuestro objetivo es que cada cliente
+                        disfrute de nuestras variedades,
+                        acompañada de un ambiente acogedor
+                        transmitiendo confianza y un estilo tierno.
+
+                    </p>
+
+
+                    <p>
+
+                        ¡Cada taza tiene algo mágico para ti !
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     MENÚ
+===================================================== -->
+
+<section id="menu"
+    class="pagina productos py-5">
+
+    <div class="container">
+
+        <h2 class="text-center fw-bold mb-5">
+
+            Nuestro Menú
+
+        </h2>
+
+
+        <div class="row g-4">
+
+
+            <!-- PRODUCTO 1 -->
+
+            <div class="col-12 col-sm-6 col-lg-3">
+
+                <div class="card h-100">
+
+                    <img src="./productos/frappe.webp"
+                        class="card-img-top"
+                        alt="Kitty Frappe">
+
+                    <div class="card-body text-center">
+
+                        <h3 class="h5">
+                            Kitty Frappe
+                        </h3>
+
+                        <p class="precio">
+                            $3.00
+                        </p>
+
+                        <button
+                            class="btn btn-kitty rounded-pill"
+                            onclick="agregar('Kitty Frappe',3.00)">
+
+                            Agregar
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- PRODUCTO 2 -->
+
+            <div class="col-12 col-sm-6 col-lg-3">
+
+                <div class="card h-100">
+
+                    <img src="./productos/capuchino.jpeg"
+                        class="card-img-top"
+                        alt="Kitty  cappuccino">
+
+                    <div class="card-body text-center">
+
+                        <h3 class="h5">
+                            Kitty Cappuccino
+                        </h3>
+
+                        <p class="precio">
+                            $2.75
+                        </p>
+
+                        <button
+                            class="btn btn-kitty rounded-pill"
+                            onclick="agregar('Kitty Cappuccino',2.75)">
+
+                            Agregar
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- PRODUCTO 3 -->
+
+            <div class="col-12 col-sm-6 col-lg-3">
+
+                <div class="card h-100">
+
+                    <img src="./productos/matcha.webp"
+                        class="card-img-top"
+                        alt="matcha">
+
+                    <div class="card-body text-center">
+
+                        <h3 class="h5">
+                            matcha  
+                        </h3>
+
+                        <p class="precio">
+                            $3.75
+                        </p>
+
+                        <button
+                            class="btn btn-kitty rounded-pill"
+                            onclick="agregar('matcha',3.75)">
+
+                            Agregar
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- PRODUCTO 4 -->
+
+            <div class="col-12 col-sm-6 col-lg-3">
+
+                <div class="card h-100">
+
+                    <img src="./productos/muffin de mora.webp"
+                        class="card-img-top"
+                        alt="muffin mora">
+
+                    <div class="card-body text-center">
+
+                        <h3 class="h5">
+                            muffin mora 
+                        </h3>
+
+                        <p class="precio">
+                            $2.00
+                        </p>
+
+                        <button
+                            class="btn btn-kitty rounded-pill"
+                            onclick="agregar('Kitty Mocha',2.00)">
+
+                            Agregar
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- PRODUCTO 5 -->
+
+            <div class="col-12 col-sm-6 col-lg-3">
+
+                <div class="card h-100">
+
+                    <img src="./productos/americano.webp"
+                        class="card-img-top"
+                        alt="Kitty Americano">
+
+                    <div class="card-body text-center">
+
+                        <h3 class="h5">
+                             Americano
+                        </h3>
+
+                        <p class="precio">
+                            $2.50
+                        </p>
+
+                        <button
+                            class="btn btn-kitty rounded-pill"
+                            onclick="agregar('Americano',2.50)">
+
+                            Agregar
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- PRODUCTO 6 -->
+
+            <div class="col-12 col-sm-6 col-lg-3">
+
+                <div class="card h-100">
+
+                    <img src="./productos/expresso.webp"
+                        class="card-img-top"
+                        alt="Espresso">
+
+                    <div class="card-body text-center">
+
+                        <h3 class="h5">
+                            Espresso
+                        </h3>
+
+                        <p class="precio">
+                            $2.25
+                        </p>
+
+                        <button
+                            class="btn btn-kitty rounded-pill"
+                            onclick="agregar(' Espresso',2.25)">
+
+                            Agregar
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- PRODUCTO 7 -->
+
+            <div class="col-12 col-sm-6 col-lg-3">
+
+                <div class="card h-100">
+
+                    <img src="./productos/muffin fresa.webp"
+                        class="card-img-top"
+                        alt="muffin de fresa">
+
+                    <div class="card-body text-center">
+
+                        <h3 class="h5">
+                            muffin de fresa 
+                        </h3>
+
+                        <p class="precio">
+                            $1.75
+                        </p>
+
+                        <button
+                            class="btn btn-kitty rounded-pill"
+                            onclick="agregar('muffin de fresa ',1.75)">
+
+                            Agregar
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- PRODUCTO 8 -->
+
+            <div class="col-12 col-sm-6 col-lg-3">
+
+                <div class="card h-100">
+
+                    <img src="./productos/onas.webp"
+                        class="card-img-top"
+                        alt="donas ">
+
+                    <div class="card-body text-center">
+
+                        <h3 class="h5">
+                            donas
+                        </h3>
+
+                        <p class="precio">
+                            $2.50
+                        </p>
+
+                        <button
+                            class="btn btn-kitty rounded-pill"
+                            onclick="agregar('donas',2.50)">
+
+                            Agregar
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- PRODUCTO 9 -->
+
+            <div class="col-12 col-sm-6 col-lg-3">
+
+                <div class="card h-100">
+
+                    <img src="./productos/orden de pan cakes.webp"
+                        class="card-img-top"
+                        alt="orden de pancakes ">
+
+                    <div class="card-body text-center">
+
+                        <h3 class="h5">
+                         orden de pancakes 
+                        </h3>
+
+                        <p class="precio">
+                            $2.75
+                        </p>
+
+                        <button
+                            class="btn btn-kitty rounded-pill"
+                            onclick="agregar('orden de pancakes',2.75)">
+
+                            Agregar
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+             <!-- PRODUCTO 9 -->
+
+            <div class="col-12 col-sm-6 col-lg-3">
+
+                <div class="card h-100">
+
+                    <img src="./productos/TÉ.webp"
+                        class="card-img-top"
+                        alt="Té Hello Kitty">
+
+                    <div class="card-body text-center">
+
+                        <h3 class="h5">
+                            Té Hello Kitty
+                        </h3>
+
+                        <p class="precio">
+                            $2.75
+                        </p>
+
+                        <button
+                            class="btn btn-kitty rounded-pill"
+                            onclick="agregar('Té Hello Kitty',2.75)">
+
+                            Agregar
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- PRODUCTO 10 -->
+
+            <div class="col-12 col-sm-6 col-lg-3">
+
+                <div class="card h-100">
+
+                    <img src="./productos/chescake.jpg"
+                        class="card-img-top"
+                        alt="Cheesecake">
+
+                    <div class="card-body text-center">
+
+                        <h3 class="h5">
+                            Hello Kitty Cheesecake
+                        </h3>
+
+                        <p class="precio">
+                            $4.00
+                        </p>
+
+                        <button
+                            class="btn btn-kitty rounded-pill"
+                            onclick="agregar('Hello Kitty Cheesecake',4.00)">
+
+                            Agregar
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div> 
+
+            
+
+           
+
+            
+
+
+            <!-- PRODUCTO 13 -->
+
+            <div class="col-12 col-sm-6 col-lg-3">
+
+                <div class="card h-100">
+
+                    <img src="./productos/combo minikitty.webp"
+                        class="card-img-top"
+                        alt="pastel">
+
+                    <div class="card-body text-center">
+
+                        <h3 class="h5">
+                            pastel
+                        </h3>
+
+                        <p class="precio">
+                            $1.75
+                        </p>
+
+                        <button
+                            class="btn btn-kitty rounded-pill"
+                            onclick="agregar('Galletas Hello Kitty',1.75)">
+
+                            Agregar
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div> 
+
+            
+</section>
+
+
+<!-- =====================================================
+     CONTACTO
+===================================================== -->
+
+<section id="contacto"
+    class="pagina py-5">
+
+    <div class="container">
+
+        <h2 class="text-center fw-bold mb-5">
+
+            Contacto
+
+        </h2>
+
+
+        <div class="row justify-content-center">
+
+            <div class="col-md-8 col-lg-6">
+
+                <div class="card shadow border-0 p-4">
+
+                    <h3 class="text-center fw-bold mb-4">
+
+                        Datos del Cliente
+
+                    </h3>
+
+
+                    <input
+                        type="text"
+                        id="nombre"
+                        class="form-control mb-3"
+                        placeholder="Nombre Completo">
+
+
+                    <input
+                        type="tel"
+                        id="telefono"
+                        class="form-control mb-3"
+                        placeholder="Teléfono">
+
+
+                    <input
+                        type="email"
+                        id="correo"
+                        class="form-control mb-3"
+                        placeholder="Correo Electrónico">
+
+
+                    <textarea
+                        id="direccion"
+                        class="form-control mb-3"
+                        rows="4"
+                        placeholder="Dirección"></textarea>
+
+
+                    <button
+                        class="btn btn-kitty rounded-pill">
+
+                        Enviar
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     CARRITO
+===================================================== -->
+
+<section id="carrito"
+    class="pagina py-5">
+
+    <div class="container">
+
+        <div class="row justify-content-center">
+
+            <div class="col-md-8 col-lg-6">
+
+                <div class="card shadow border-0 p-4">
+
+                    <h2 class="text-center fw-bold mb-4">
+
+                        Carrito de Compras
+
+                    </h2>
+
+
+                    <ul id="lista"
+                        class="list-group mb-4">
+                    </ul>
+
+
+                    <h3 class="text-center">
+
+                        Total:
+
+                        $<span id="total">
+                            0.00
+                        </span>
+
+                    </h3>
+
+
+                    <button
+                        onclick="comprar()"
+                        class="btn btn-kitty btn-lg rounded-pill mt-3">
+
+                        Comprar
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =====================================================
+     FOOTER
+===================================================== -->
+
+<footer class="text-center py-4">
+
+    <p class="mb-0">
+
+        © 2026 Hello Kitty Café
+
+    </p>
+
+</footer>
+
+
+<!-- =====================================================
+     JAVASCRIPT
+===================================================== -->
+
+<script>
+
+    /* =========================
+       CAMBIAR DE PÁGINA
+    ========================= */
+
+    function mostrarPagina(pagina) {
+
+        const paginas =
+            document.querySelectorAll(".pagina");
+
+        paginas.forEach(function(seccion) {
+
+            seccion.classList.remove("activa");
+
+        });
+
+
+        document
+            .getElementById(pagina)
+            .classList.add("activa");
+
+
+        window.scrollTo({
+            top: 0,
+            behavior: "smooth"
+        });
+
+
+        /* Cerrar menú en celular */
+
+        const menu =
+            document.getElementById("menuNav");
+
+        if (menu.classList.contains("show")) {
+
+            const boton =
+                document.querySelector(".navbar-toggler");
+
+            boton.click();
+
+        }
+
+
+        /* Actualizar carrito */
+
+        if (pagina === "carrito") {
+
+            mostrarCarrito();
+
+        }
+
+    }
+
+
+    /* =========================
+       CARRITO
+    ========================= */
+
+    let carrito = [];
+
+    let total = 0;
+
+
+    function agregar(nombre, precio) {
+
+        carrito.push({
+
+            nombre: nombre,
+
+            precio: precio
+
+        });
+
+
+        total += precio;
+
+
+        alert(
+            nombre +
+            " fue agregado al carrito "
+        );
+
+    }
+
+
+    function mostrarCarrito() {
+
+        const lista =
+            document.getElementById("lista");
+
+        const totalHTML =
+            document.getElementById("total");
+
+
+        lista.innerHTML = "";
+
+
+        carrito.forEach(function(producto, indice) {
+
+            const elemento =
+                document.createElement("li");
+
+
+            elemento.className =
+                "list-group-item d-flex justify-content-between align-items-center";
+
+
+            elemento.innerHTML = `
+
+                <span>
+                    ${producto.nombre}
+                </span>
+
+                <strong>
+                    $${producto.precio.toFixed(2)}
+                </strong>
+
+            `;
+            lista.appendChild(elemento);
+        });
+        totalHTML.textContent =
+            total.toFixed(2);
+
+    }
+    /* =========================
+       COMPRAR
+    ========================= */
+    function comprar() {
+        if (carrito.length === 0) {
+
+            alert(
+                "El carrito está vacío "
+            );
+            return;
+        }
+        const nombre =
+            document.getElementById("nombre");
+        const telefono =
+            document.getElementById("telefono");
+        const correo =
+            document.getElementById("correo");
+        const direccion =
+            document.getElementById("direccion");
+        if (
+            !nombre ||
+            !telefono ||
+            !correo ||
+            !direccion
+        ) {
+            alert(
+                "Primero debes ingresar tus datos en Contacto."
+            );
+            mostrarPagina("contacto");
+            return;
+        }
+        if (
+            nombre.value.trim() === "" ||
+            telefono.value.trim() === "" ||
+            correo.value.trim() === "" ||
+            direccion.value.trim() === ""
+        ) {
+            alert(
+                "Por favor completa todos los datos."
+            );
+            mostrarPagina("contacto");
+            return;
+        }
+        alert(
+            "¡Compra realizada correctamente! "
+        );
+        carrito = [];
+        total = 0;
+        mostrarCarrito();
+    }
+</script>
+<script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js">
+</script>
+   </body>
+   </html>
